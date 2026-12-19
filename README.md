@@ -16,7 +16,7 @@
 
 | Order form                           |Track Orders                                |  
 |--------------------------------------|--------------------------------------------|
-| ![Order form](screenshots/order.png) |![Track Orders](screenshots\track_order.png)|
+| ![Order form](screenshots/order.png) |![Track Orders](screenshots/track_order.png)|
 
 ---
 
